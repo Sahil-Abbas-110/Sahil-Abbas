@@ -1,0 +1,55 @@
+SAHIL ABBAS
+Software Engineer
++91 9897195582, sahilabbas6453@gmail.com, https://www.linkedin.com/in/sahil-abbas-110-/ , Bangalore, India
+
+Summary
+Software Engineer 2 at Dell Technologies with a Master of Engineering and 3+ years of experience designing
+and implementing enterprise-scale data protection solutions. Designed and developed DD Telemetry Collector
+tool for Data Domain products, driving a 70% reduction in customer escalations. Built RestFul endpoints to
+enable/disable CloudIQ and to get ESE status using FastAPI, with PostgreSQL as the database. Regional winner
+of the ISG AI Innovation Hackathon in the “Ready to Fly” and AIOps categories. Experienced in AI-assisted
+software development to accelerate coding, debugging, and development workflows.
+
+Experience
+Software Engineer 2
+Dell Technologies                                                                  July. 2024– Aug. 2026
+Bengaluru, India
+• Designed and developed python based dd telemetry collector tool integrated across Data Domain products to
+  collect and process system telemetry- including alerts, performance, configuration, and security data. Adopted by
+  17,000+ customers, the tool reduced escalations by 70%, enabling proactive issue detection, faster troubleshooting,
+  improved product visibility, and reduced operational overhead for support and engineering teams.
+• Fixed a critical race condition in the telemetry collector where concurrent every-5-min and every-hour instances
+  shared temp file namespaces, causing data loss in capacityInfo payloads. Implemented type-specific temp file
+  isolation, eliminating cross-instance interference.
+• Resolved critical customer visibility issues affecting DD9410, DD9910, and DDVE models in the CloudIQ
+  portal by improving data retrieval through PostgreSQL and implementing system and data-flow improvements,
+  restoring reliable product visibility for affected customer environments.
+• Developed RESTful API endpoints using FastAPI to enable/disable CloudIQ and retrieve ESE status, with the
+  CloudIQ enable workflow triggering a scheduled cron job.
+• Developed CLI and REST API automation using Pytest, reducing manual testing effort by 80% and improving test
+  efficiency.
+• Led a department-wide automation initiative- training team members on Python and building 100+ reusable
+  libraries that grew automation adoption from 20% to 70%.
+
+Internship
+Dell Technologies                                                                 Jun 2023- Jun 2024
+Bengaluru, India
+• Ledthe migration of large-scale SNMP and Auto-Support test automation from Ruby to Python, improving
+  maintainability and scalability.
+• Developed automated tests for SNMP v2/v3 validation, trap handling, community management, and ESE.
+• Developed an AI-powered onboarding chatbot using Microsoft Power Virtual Agents and Microsoft Teams.
+  Designed and tested conversational workflows for new-hire onboarding, HR FAQs, and access to company resources.
+
+Technical Skills
+Languages: Python, Java, SQL
+Core CS: DSA, OOP, Multithreading, Concurrency, Design Patterns, LLD, DBMS, OS , Networking
+Databases: PostgreSQL
+DevOps: GIT, Jenkins, CI/CD
+Testing & Automation:: Pytest, API Automation and Product Testing
+Backend & Architecture : REST APIs, Microservices Architecture
+
+Education
+Thapar university
+Master’s of Engineering, Computer Science and Engineering
+Patiala, Punjab
+2022- 2024
